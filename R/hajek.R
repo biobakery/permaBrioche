@@ -560,7 +560,9 @@ hajek_repeat_measures_core <- function(D,
 #' blocks <- factor(rep(1:2, each = 2))
 #' block_data <- data.frame(Z = c(0, 1))
 #' bugs <- matrix(rexp(n * 5), nrow = n)
-#'
+#' rownames(permute_within) <- paste0("sample", seq_len(n))
+#' rownames(bugs) <- rownames(permute_within)
+#' 
 #' hajek_repeat_measures_loc_and_disp(
 #'   D = NULL,
 #'   permute_within = permute_within,
