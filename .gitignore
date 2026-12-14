@@ -9,3 +9,15 @@ permabrioche.BiocCheck/
 .DS_Store
 man/*_cache/
 man/*_files/
+
+# R build/check artifacts
+*.Rcheck/
+..Rcheck/
+*.tar.gz
+Rplots.pdf
+
+# R build/check artifacts
+*.Rcheck/
+..Rcheck/
+*.tar.gz
+Rplots.pdf
